@@ -1,6 +1,6 @@
 # ru-term-finder
 
-Your glossary lists **повышенный спрос** (*high demand*). The text you're translating says **из-за повышенного спроса** (*because of high demand*). This tool finds the phrase even though both words have changed their endings. It shows you the wording from the text alongside the translation from your glossary.
+This tool finds the phrase even though the terms have changed their endings. It shows you the wording from the text alongside the translation from your glossary.
 
 [Инструкция на русском](README.ru.md)
 

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ru-term-finder"
+version = "0.1.0"
+description = "Find inflected Russian glossary phrases in plain text"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = [
+  "natasha==1.6.0",
+  "pymorphy3==2.0.6",
+  "pymorphy3-dicts-ru==2.4.417150.4580142",
+]
+
+[project.scripts]
+ru-term-finder = "ru_term_finder:main"
+
+[tool.setuptools]
+py-modules = ["ru_term_finder"]
